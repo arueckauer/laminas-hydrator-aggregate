@@ -13,7 +13,9 @@
     ],
     "homepage": "https://github.com/arueckauer/laminas-hydrator-hydrator",
     "require": {
-        "php": "~8.2.0"
+        "php": "~8.2.0",
+        "laminas/laminas-eventmanager": "^3.14",
+        "laminas/laminas-hydrator": "^4.16"
     },
     "require-dev": {
         "ergebnis/composer-normalize": "^2.48.2"
