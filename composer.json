@@ -18,7 +18,10 @@
         "laminas/laminas-hydrator": "^4.16"
     },
     "require-dev": {
-        "ergebnis/composer-normalize": "^2.48.2"
+        "ergebnis/composer-normalize": "^2.48.2",
+        "laminas/laminas-coding-standard": "^3.1",
+        "phpcsstandards/phpcsextra": "^1.4.1",
+        "phpunit/phpunit": "^11.5.42"
     },
     "minimum-stability": "dev",
     "prefer-stable": true,
@@ -29,6 +32,7 @@
     },
     "config": {
         "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true,
             "ergebnis/composer-normalize": true
         },
         "audit": {
