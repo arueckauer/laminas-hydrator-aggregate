@@ -1,0 +1,31 @@
+{
+    "name": "arueckauer/laminas-hydrator-hydrator",
+    "description": "Example project on how to use Laminas\\Hydrator\\Aggregate\\AggregateHydrator",
+    "license": "BSD-3-Clause",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "LaminasHydratorHydrator\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Andi Rückauer",
+            "email": "rueckauer@intelliact.ch",
+            "homepage": "https://arueckauer.github.io/",
+            "role": "Developer"
+        }
+    ],
+    "homepage": "https://github.com/arueckauer/laminas-hydrator-hydrator",
+    "require": {},
+    "require-dev": {},
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "config": {
+        "audit": {
+            "abandoned": "report"
+        },
+        "sort-packages": true
+    }
+}
+
