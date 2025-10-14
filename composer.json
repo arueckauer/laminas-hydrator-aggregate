@@ -17,15 +17,18 @@
         }
     ],
     "homepage": "https://github.com/arueckauer/laminas-hydrator-hydrator",
-    "require": {},
-    "require-dev": {},
+    "require-dev": {
+        "ergebnis/composer-normalize": "^2.48.2"
+    },
     "minimum-stability": "dev",
     "prefer-stable": true,
     "config": {
         "audit": {
             "abandoned": "report"
         },
-        "sort-packages": true
+        "sort-packages": true,
+        "allow-plugins": {
+            "ergebnis/composer-normalize": true
+        }
     }
 }
-
